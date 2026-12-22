@@ -1,4 +1,4 @@
 # NLP Labs
 
-تطبيقات ومختبرات عملي مقرر معالجة اللغات الطبيعية (Natural Language Processing).
+تطبيقات ومختبرات عملي لمقرر معالجة اللغات الطبيعية (Natural Language Processing).
 
